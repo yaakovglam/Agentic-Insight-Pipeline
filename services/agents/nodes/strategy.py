@@ -1,0 +1,1 @@
+"""Executive strategy agent placeholder."""
